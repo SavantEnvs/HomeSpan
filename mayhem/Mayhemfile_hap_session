@@ -1,0 +1,9 @@
+project: savantenvs/HomeSpan
+target: hap_session
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hap_session/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_hap_session
+    libfuzzer: true
+    timeout: 10

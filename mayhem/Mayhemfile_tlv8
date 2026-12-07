@@ -1,0 +1,9 @@
+project: savantenvs/HomeSpan
+target: tlv8
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tlv8/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tlv8
+    libfuzzer: true
+    timeout: 5

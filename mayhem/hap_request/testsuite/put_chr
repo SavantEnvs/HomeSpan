@@ -1,0 +1,5 @@
+PUT /characteristics HTTP/1.1
+Content-Type: application/hap+json
+Content-Length: 49
+
+{"characteristics":[{"aid":1,"iid":9,"value":1}]}

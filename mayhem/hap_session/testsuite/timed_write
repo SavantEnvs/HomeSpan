@@ -1,0 +1,9 @@
+PUT /prepare HTTP/1.1
+Content-Type: application/hap+json
+Content-Length: 30
+
+{"ttl":2500,"pid":11122333444}ÿHSÿPUT /characteristics HTTP/1.1
+Content-Type: application/hap+json
+Content-Length: 67
+
+{"characteristics":[{"aid":1,"iid":5,"value":1}],"pid":11122333444}

@@ -1,0 +1,2 @@
+GET /characteristics?id=1.2,1.3,2.1&meta=1&perms=1&type=1&ev=1 HTTP/1.1
+

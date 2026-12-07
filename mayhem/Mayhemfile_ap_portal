@@ -1,0 +1,9 @@
+project: savantenvs/HomeSpan
+target: ap_portal
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ap_portal/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ap_portal
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,2 @@
+GET /status?refresh=%41%41%41%41%41 HTTP/1.1
+
